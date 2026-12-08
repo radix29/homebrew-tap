@@ -12,23 +12,23 @@ class Gossms < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/radix29/gossms/releases/download/v1.0.0/gossms_v1.0.0_darwin_arm64.tar.gz"
-      sha256 "4e64f7c95b2864835bfccd60bc06ad6a438edfc2f3ab219b5cf8745f71611d80"
+      url "https://github.com/radix29/gossms/releases/download/v1.0.1/gossms_v1.0.1_darwin_arm64.tar.gz"
+      sha256 "7316bbf888a7c1a0f5d31ac78b39e28f3a1cd9c580432078fdc839328f81b47a"
     end
     on_intel do
-      url "https://github.com/radix29/gossms/releases/download/v1.0.0/gossms_v1.0.0_darwin_amd64.tar.gz"
-      sha256 "860d1cd241cfccf04fc5b0d9b311fa08bb0b3b3f5fa2e5c54028c4b938e74749"
+      url "https://github.com/radix29/gossms/releases/download/v1.0.1/gossms_v1.0.1_darwin_amd64.tar.gz"
+      sha256 "0b62b64fde12c2d94e1861fa3a14a4011adf3030f13af80dad57e608cfbe2b4c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/radix29/gossms/releases/download/v1.0.0/gossms_v1.0.0_linux_arm64.tar.gz"
-      sha256 "704349298987e11d5004827a59d034ec1fcaf8c2a96b4d844e3585b908d881d9"
+      url "https://github.com/radix29/gossms/releases/download/v1.0.1/gossms_v1.0.1_linux_arm64.tar.gz"
+      sha256 "e7c50300cbe01f4280dbe11506b4796923215af1e94200d7d4ac136a1d77d595"
     end
     on_intel do
-      url "https://github.com/radix29/gossms/releases/download/v1.0.0/gossms_v1.0.0_linux_amd64.tar.gz"
-      sha256 "f8a866be0189449597bf148a649ef70880b4e89873266dcea8bf5e11111792b6"
+      url "https://github.com/radix29/gossms/releases/download/v1.0.1/gossms_v1.0.1_linux_amd64.tar.gz"
+      sha256 "0402bc952cb51871a536533211aa274523fa6397a8c8614415967a31eab7278a"
     end
   end
 
